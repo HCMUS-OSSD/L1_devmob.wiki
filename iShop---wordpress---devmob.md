@@ -5,9 +5,16 @@ Người dùng khi truy cập vào website có thể xem các mặt hàng, tìm 
 
 Ngoài ra quản trị viên sẽ có tài khoản riêng để quản lý sản phẩm và tài khoản người dùng. Chức năng quản lý sẽ bao gồm: tìm kiếm, thêm, xóa, sửa thông tin về các sản phẩm, danh mục sản phẩm, ...
 
-## 2.Cài đặt giao diện:
+## 2.Thư viện cài đặt:
 
-* Cài đặt theme iTek, tạo theme con tuỳ chỉnh theo ý muốn
+* CMS sử dụng: wordpress
+* Cài đặt giao diện: cài đặt theme iTek, tạo theme con tuỳ chỉnh theo ý muốn
+* Viết custom taxonomy, custom post type bằng plugin piklist
+* Hiển thị kiểu lưới bằng plugin Post Grid
+* Chỉnh kích thước hình ảnh bằng plugin Regenerate Thumbnails
+* Sử dụng plugin ninja form để cài đặt form
+* Popup modal bằng plugin Popup Maker
+
 
 
 ## 3.Thiết kế giao diện:
@@ -21,14 +28,14 @@ Ngoài ra quản trị viên sẽ có tài khoản riêng để quản lý sản
 * Đăng nhập: 
 ![dang-nhap](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/dang-nhap.png)
 
-* Lọc theo danh mục: viết custom taxonomy bằng plugin piklist, hiện thị kiểu lưới bằng plugin Post Grid, chỉnh kích thước hình ảnh bằng plugin Regenerate Thumbnails
+* Lọc theo danh mục: 
 ![taxonomy-mac](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/Screen%20Shot%202017-05-26%20at%2012.38.29%20AM%20(2).png)
 
 * Chi tiết sản phẩm:
 
 ![chi-tiet-san-pham](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/Screen%20Shot%202017-05-26%20at%2012.38.34%20AM%20(2).png) 
 
-* Đặt hàng:sử dụng plugin ninja form để cài đặt form, popup modal bằng plugin Popup Maker
+* Đặt hàng:
 
 ![dat-hang](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/Screen%20Shot%202017-05-26%20at%2012.38.36%20AM%20(2).png)
 
