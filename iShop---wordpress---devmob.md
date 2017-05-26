@@ -22,7 +22,7 @@ Ngoài ra quản trị viên sẽ có tài khoản riêng để quản lý sản
 ![dang-nhap](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/dang-nhap.png)
 
 * Lọc theo danh mục: viết custom taxonomy bằng plugin piklist, hiện thị kiểu lưới bằng plugin Post Grid, chỉnh kích thước hình ảnh bằng plugin Regenerate Thumbnails
-![taxonomy-mac](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/Screen%20Shot%202017-05-26%20at%2012.38.13%20AM%20(2).png)
+![taxonomy-mac](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/Screen%20Shot%202017-05-26%20at%2012.38.29%20AM%20(2).png)
 
 * Chi tiết sản phẩm:
 
