@@ -12,4 +12,4 @@ Ngoài ra quản trị viên sẽ có tài khoản riêng để quản lý sản
 
 ## 3.Thiết kế giao diện:
 *  Trang chủ
-![home-page](https://drive.google.com/open?id=0B3PX2e6ier48TXBna0tES25sdlU)
+![home-page](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/Screen%20Shot%202017-05-26%20at%2012.38.07%20AM%20(2).png)
