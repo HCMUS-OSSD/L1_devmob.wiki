@@ -37,3 +37,113 @@ Ngoài ra quản trị viên sẽ có tài khoản riêng để quản lý sản
 ![thanh-toan](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/thanh-toan-1.png)
 
 ![thanh-toan](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/thanh-toan-2.png)
+## 4. Đặc tả hệ thống và sơ đồ use case:
+# Use case 01: Đăng kí
+*Mô tả:	Đăng ký tài khoản
+
+*Tác nhân: Khách hàng
+
+*Use case liên quan:	Đăng Nhập
+
+Dòng sự kiện chính:
+
+-Nhập id
+
+-Nhập mật khẩu
+
+-Nhập lại mật khẩu
+
+-Nhập email
+
+-Bấm nút ‘Đăng ký’
+## Use case 02: Đăng nhập
+Mô tả:	Đăng nhập tài khoản vào hệ thống .
+
+* Tác nhân: Khách hàng.
+
+* Use case liên quan: Đặt Hàng, Đăng Ký.
+
+* Tiền điều kiện: Đã có tài khoản
+
+* Dòng sự kiện chính:
+
+- Nhập id .
+
+- Nhập mật khẩu.
+
+- Bấm nút ‘Đăng nhập’.
+
+- Kiểm tra tài khoản.
+
+- [Hợp lệ]Đăng nhập vào hệ thống.
+
+- Kiểm tra tình trạng thân thiết.
+## Use case 03: Đặt hàng
+* Mô tả: Cho khách hàng đặt hàng sản phẩm cần mua.
+
+* Tác nhân: Khách hàng.
+
+* Use case liên quan: Đặt hàng, thanh toán, đăng nhập.
+
+* Tiền điều kiện: Đã có tài khoản và đăng nhập.
+
+* Dòng sự kiện chính:
+
+- Chọn một hoặc nhiều sản phẩm.
+
+- Đặt hàng.
+
+- Hệ thống đưa ra thông tin của đơn hàng trong đó có các thông tin ( tên sản phảm, mã sản phẩm,…).
+
+- Hoàn tất việc đặt hàng
+
+- Hệ thống gửi mail tự động để xác nhận đơn hàng
+## Use case 04: Thanh toán
+
+* Mô tả: Khách hàng điền thông tin cá nhân (số điện thoại, địa chỉ, họ tên) để giao hàng.
+
+* Tác nhân: Khách hàng
+
+* Use case liên quan: Đặt hàng, thanh toán, đăng nhập.
+
+* Tiền điều kiện: Đã chọn sản phẩm và nhấn “Đặt hàng” ở Use Case Đặt Hàng.
+
+* Dòng sự kiện chính:
+
+- Điền thông tin cả nhân.
+
+- Khách hàng nhấn Thanh Toán.
+## Use case 05: Tìm kiếm
+
+* Mô tả: Cho khách hàng tìm kiếm sản phẩm cần mua.
+
+* Tác nhân: Khách hàng.
+
+* Use case liên quan:	Không có.
+
+* Tiền điều kiện: Không có.
+
+* Dòng sự kiện chính:
+
+- Khách hàng điền tên sản phẩm.
+
+- Khách hàng bấm nút Tìm kiếm.
+## Use case 06: Huỷ đơn hàng
+
+* Mô tả: Nhân viên bán hàng hủy đơn hàng nếu không phù hợp
+
+* Tác nhân: Nhân viên bán hàng
+
+* Use case liên quan:	Đặt đơn hàng
+
+* Tiền điều kiện: Có đơn hàng trong hệ thống
+
+* Dòng sự kiện chính:
+
+- Nhập mã đơn hàng hàng cần hủy
+
+- Hệ thống hiển thị đơn hàng ( mã đơn hàng, tên khách hàng, địa chỉ…)
+
+- Bấm nút ‘Hủy’
+
+- Hủy hoàn tất hóa đơn
