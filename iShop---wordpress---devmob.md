@@ -13,3 +13,7 @@ Ngoài ra quản trị viên sẽ có tài khoản riêng để quản lý sản
 ## 3.Thiết kế giao diện:
 *  Trang chủ
 ![home-page](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/Screen%20Shot%202017-05-26%20at%2012.38.07%20AM%20(2).png)
+* Lọc theo danh mục: viết custom taxonomy
+![taxonomy-mac](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/Screen%20Shot%202017-05-26%20at%2012.38.13%20AM%20(2).png)
+* Đặt hàng:
+![dat-hang](https://github.com/HCMUS-OSSD/L1_devmob/blob/dev/screenshot/Screen%20Shot%202017-05-26%20at%2012.38.36%20AM%20(2).png)
